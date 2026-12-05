@@ -1,0 +1,4 @@
+:HL["/sportyhub/_next/static/chunks/0ayk4y95x3m9x.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"qUyEyaJmhrZ_yzBr2fr3P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
